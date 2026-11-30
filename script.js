@@ -1,7 +1,9 @@
 const YEAR = 2026;
 const RECIPIENT = "Lasse";
 
-const TEST_MODE = true;
+// ZENTRALER TESTSCHALTER
+const TEST_MODE = false;
+
 
 const TITLES = [
   "Du dieses wunderschöne Lächeln hast, das mich immer wieder ansteckt.",
@@ -34,16 +36,13 @@ function localToday() {
   return { year: now.getFullYear(), month: now.getMonth() + 1, day: now.getDate() };
 }
 function isUnlocked(day) {
-  const today = localToday();
-  return today.year > YEAR || (today.year === YEAR && today.month === 12 && today.day >= day);
-}
-  /*
-  function isUnlocked(day) {
   if (TEST_MODE) return true;
-  const today = localToday();
-  return today.year > YEAR || (today.year === YEAR && today.month === 12 && today.day >= day);
 
-}*/
+  const today = localToday();
+  return today.year > YEAR ||
+    (today.year === YEAR && today.month === 12 && today.day >= day);
+}
+
 function getUnlockedCount() {
   if (TEST_MODE) return 24;
 
@@ -53,6 +52,7 @@ function getUnlockedCount() {
   if (today.month > 12) return 24;
   return Math.min(24, Math.max(0, today.day));
 }
+
 function setRecipient() {
   document.querySelectorAll("[data-recipient]").forEach(el => el.textContent = RECIPIENT);
 }
