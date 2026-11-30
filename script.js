@@ -33,17 +33,17 @@ function localToday() {
   const now = new Date();
   return { year: now.getFullYear(), month: now.getMonth() + 1, day: now.getDate() };
 }
-/*function isUnlocked(day) {
+function isUnlocked(day) {
   const today = localToday();
   return today.year > YEAR || (today.year === YEAR && today.month === 12 && today.day >= day);
-}*/
-  
+}
+  /*
   function isUnlocked(day) {
   if (TEST_MODE) return true;
   const today = localToday();
   return today.year > YEAR || (today.year === YEAR && today.month === 12 && today.day >= day);
 
-}
+}*/
 function getUnlockedCount() {
   if (TEST_MODE) return 24;
 
