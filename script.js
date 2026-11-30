@@ -1,7 +1,7 @@
 const YEAR = 2026;
 const RECIPIENT = "Lasse";
 
-const TEST_MODE = true;
+const TEST_MODE = false;
 
 const TITLES = [
   "Du dieses wunderschöne Lächeln hast, das mich immer wieder ansteckt.",
