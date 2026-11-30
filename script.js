@@ -75,11 +75,15 @@ function renderCalendar() {
     if (unlocked) {
       tile.href = `tuerchen.html?tag=${day}`;
       tile.setAttribute("aria-label", `Türchen ${day} öffnen`);
-    } else {
-      tile.setAttribute("aria-label", `Türchen ${day} ist noch verschlossen`);
-      tile.setAttribute("aria-disabled", "true");
-      tile.title = "Sei nicht zu neugierig – alles zu seiner Zeit.";
-    }
+} else {
+  tile.setAttribute("aria-label", `Türchen ${day} ist noch verschlossen`);
+  tile.setAttribute("aria-disabled", "true");
+  tile.title = "Ein bisschen Geduld noch! Dieses Türchen öffnet sich erst am " + day + ". Dezember. ♡";
+
+  tile.addEventListener("click", () => {
+    alert("Na, bist Du neugierig? Ein kleines bisschen Geduld noch – dieses Türchen öffnet sich erst am " + day + ". Dezember. ♡");
+  });
+}
     const number = document.createElement("span");
     number.className = "number";
     number.textContent = String(day).padStart(2, "0");
