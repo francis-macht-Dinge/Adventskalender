@@ -141,7 +141,7 @@ function renderDoor() {
   if (day === 24) {
     message.hidden = false;
     message.textContent =
-      "Auch wenn wir uns noch gar nicht so lange kennen, bist Du mir schon jetzt auf eine ganz besondere Weise ans Herz gewachsen. Ich mag die Zeit mit Dir, freue mich auf jedes Wiedersehen und darauf, noch viele weitere Seiten an Dir kennenzulernen. Ich weiß nicht, was die Zukunft für uns bereithält, aber ich freue mich sehr darauf, es gemeinsam herauszufinden. Schön, dass es Dich gibt.";
+      "Auch wenn wir uns noch gar nicht so lange kennen, bist Du mir auf eine ganz besondere Weise ans Herz gewachsen. Ich mag die Zeit mit Dir, freue mich auf jedes Wiedersehen und darauf, nochmehr Zeit mit Dir zu verbrigngen und viele weitere Seiten an Dir kennenzulernen. Ich weiß nicht, was die Zukunft für uns bereithält, aber ich freue mich sehr darauf, es gemeinsam herauszufinden. Schön, dass es Dich gibt.";
   } else {
     message.hidden = true;
   }
