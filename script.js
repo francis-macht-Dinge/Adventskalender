@@ -2,7 +2,7 @@ const YEAR = 2026;
 const RECIPIENT = "Lasse";
 
 // ZENTRALER TESTSCHALTER
-const TEST_MODE = false;
+const TEST_MODE = true;
 
 
 const TITLES = [
